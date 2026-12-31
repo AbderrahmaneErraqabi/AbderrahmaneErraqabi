@@ -19,10 +19,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/AbderrahmaneErraqabi/TangDeck"><strong>TangDeck</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AbderrahmaneErraqabi/TangDeck">View repository ↗</a><br />
-  <sub>FPGA real-time dual-deck digital DJ &amp; audio DSP system on Sipeed Tang Nano 20K · 72 MHz · 8 MiB SDRAM · 24-bit I2S · 256-pt HW FFT</sub>
+  <sub><a href="https://github.com/AbderrahmaneErraqabi/TangDeck"><strong>TangDeck</strong></a> · FPGA real-time dual-deck DJ &amp; audio DSP on Sipeed Tang Nano 20K (72 MHz · 8 MiB SDRAM · 24-bit I2S · 256-pt HW FFT)</sub>
 </p>
 
 <p align="center">

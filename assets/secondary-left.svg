@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="432" height="244" viewBox="0 0 432 244" role="img" aria-label="pico-spi-analyzer">
-  <rect x="0.75" y="0.75" width="430.5" height="242.5" rx="12" fill="#121215" stroke="#242429" stroke-width="1"/>
-  <text x="28" y="38" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500">
-    <tspan fill="#9898a0">RP2350 &amp; ESP32</tspan><tspan fill="#686870"> · </tspan><tspan fill="#7bc49e">36/36 verified</tspan>
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="248" viewBox="0 0 354 248" role="img" aria-label="pico-spi-analyzer">
+  <rect x="0.75" y="0.75" width="352.5" height="246.5" rx="12" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <text x="24" y="36" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.2" font-weight="500">
+    <tspan fill="#9a9aa2">RP2350 &amp; ESP32</tspan><tspan fill="#6c6c75"> · </tspan><tspan fill="#7bc49e">36/36 verified</tspan>
   </text>
-  <text x="404" y="38" text-anchor="end" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#9898a0">↗</text>
+  <text x="330" y="36" text-anchor="end" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" fill="#9a9aa2">↗</text>
 
-  <text x="28" y="69" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="21" font-weight="600" fill="#f3f3f1" letter-spacing="-0.4">pico-spi-analyzer</text>
-  <text x="28" y="95" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="400" fill="#9898a0">
-    <tspan x="28" dy="0">SPI test and capture bench for Pico 2 and</tspan>
-    <tspan x="28" dy="21">ESP32 WROVER</tspan>
+  <text x="24" y="68" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="21.5" font-weight="600" fill="#f3f3f1" letter-spacing="-0.45">pico-spi-analyzer</text>
+  <text x="24" y="95" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.8" font-weight="400" fill="#9a9aa2">
+    <tspan x="24" dy="0">SPI test and capture bench for Pico 2 and</tspan>
+    <tspan x="24" dy="21">ESP32 WROVER</tspan>
   </text>
 
-  <rect x="28" y="122" width="56" height="25" rx="6" fill="#7da8d8" fill-opacity="0.10" stroke="#7da8d8" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="56.0" y="138.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="500" fill="#7da8d8">Python</text>
-  <rect x="91" y="122" width="28" height="25" rx="6" fill="#18181c" fill-opacity="1" stroke="#242429" stroke-opacity="1" stroke-width="1"/>
-  <text x="105.0" y="138.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="500" fill="#d4d4d8">C</text>
-  <rect x="126" y="122" width="40" height="25" rx="6" fill="#18181c" fill-opacity="1" stroke="#242429" stroke-opacity="1" stroke-width="1"/>
-  <text x="146.0" y="138.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="500" fill="#d4d4d8">C++</text>
+  <rect x="24" y="124" width="57" height="25" rx="6" fill="#7da8d8" fill-opacity="0.11" stroke="#7da8d8" stroke-opacity="0.42" stroke-width="1"/>
+  <text x="52.5" y="140.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="500" fill="#7da8d8">Python</text>
+  <rect x="88" y="124" width="28" height="25" rx="6" fill="#18181c" fill-opacity="1" stroke="#242429" stroke-opacity="1" stroke-width="1"/>
+  <text x="102.0" y="140.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="500" fill="#d4d4d8">C</text>
+  <rect x="123" y="124" width="41" height="25" rx="6" fill="#18181c" fill-opacity="1" stroke="#242429" stroke-opacity="1" stroke-width="1"/>
+  <text x="143.5" y="140.5" text-anchor="middle" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="500" fill="#d4d4d8">C++</text>
 
   <!-- Clean 3-channel SPI Logic Analyzer capture -->
-  <rect x="24" y="158" width="384" height="72" rx="8" fill="#0c0c0e" stroke="#1c1c21" stroke-width="1"/>
-  <text x="34" y="178" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="8.8" fill="#7da8d8">SCK</text>
-  <path d="M 72 180 H 85.5 V 170 H 99.0 V 180 H 112.5 V 170 H 126.0 V 180 H 139.5 V 170 H 153.0 V 180 H 166.5 V 170 H 180.0 V 180 H 193.5 V 170 H 207.0 V 180 H 220.5 V 170 H 234.0 V 180 H 247.5 V 170 H 261.0 V 180 H 274.5 V 170 H 288.0 V 180 H 301.5 V 170 H 315.0 V 180 H 328.5 V 170 H 342.0 V 180 H 355.5 V 170 H 369.0 V 180 H 382.5 V 170 H 396.0" fill="none" stroke="#7da8d8" stroke-opacity="0.75" stroke-width="1.35"/>
-  <text x="34" y="198" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="8.8" fill="#d4a86a">MOSI</text>
-  <path d="M 72 200 H 85.5 H 99.0 V 190 H 112.5 H 126.0 V 200 H 139.5 V 190 H 153.0 V 200 H 166.5 H 180.0 V 190 H 193.5 V 200 H 207.0 V 190 H 220.5 H 234.0 H 247.5 V 200 H 261.0 V 190 H 274.5 V 200 H 288.0 H 301.5 V 190 H 315.0 H 328.5 V 200 H 342.0 V 190 H 355.5 V 200 H 369.0 H 382.5 H 396.0" fill="none" stroke="#d4a86a" stroke-opacity="0.72" stroke-width="1.35"/>
-  <text x="34" y="218" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="8.8" fill="#7bc49e">MISO</text>
-  <path d="M 72 210 H 85.5 V 220 H 99.0 H 112.5 V 210 H 126.0 H 139.5 V 220 H 153.0 V 210 H 166.5 H 180.0 V 220 H 193.5 V 210 H 207.0 V 220 H 220.5 H 234.0 V 210 H 247.5 H 261.0 V 220 H 274.5 V 210 H 288.0 H 301.5 V 220 H 315.0 H 328.5 V 210 H 342.0 V 220 H 355.5 V 210 H 369.0 H 382.5 V 220 H 396.0" fill="none" stroke="#7bc49e" stroke-opacity="0.72" stroke-width="1.35"/>
+  <rect x="20" y="162" width="314" height="72" rx="8" fill="#0c0c0e" stroke="#1c1c21" stroke-width="1"/>
+  <text x="30" y="182" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="9" fill="#7da8d8">SCK</text>
+  <path d="M 66 184 H 78.6 V 174 H 91.2 V 184 H 103.8 V 174 H 116.4 V 184 H 129.0 V 174 H 141.6 V 184 H 154.2 V 174 H 166.8 V 184 H 179.4 V 174 H 192.0 V 184 H 204.6 V 174 H 217.2 V 184 H 229.8 V 174 H 242.4 V 184 H 255.0 V 174 H 267.6 V 184 H 280.2 V 174 H 292.8 V 184 H 305.4 V 174 H 318.0" fill="none" stroke="#7da8d8" stroke-opacity="0.78" stroke-width="1.35"/>
+  <text x="30" y="202" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="9" fill="#d4a86a">MOSI</text>
+  <path d="M 66 204 H 78.6 H 91.2 V 194 H 103.8 H 116.4 V 204 H 129.0 V 194 H 141.6 V 204 H 154.2 H 166.8 V 194 H 179.4 V 204 H 192.0 V 194 H 204.6 H 217.2 H 229.8 V 204 H 242.4 V 194 H 255.0 V 204 H 267.6 H 280.2 V 194 H 292.8 H 305.4 V 204 H 318.0" fill="none" stroke="#d4a86a" stroke-opacity="0.75" stroke-width="1.35"/>
+  <text x="30" y="222" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="9" fill="#7bc49e">MISO</text>
+  <path d="M 66 214 H 78.6 V 224 H 91.2 H 103.8 V 214 H 116.4 H 129.0 V 224 H 141.6 V 214 H 154.2 H 166.8 V 224 H 179.4 V 214 H 192.0 V 224 H 204.6 H 217.2 V 214 H 229.8 H 242.4 V 224 H 255.0 V 214 H 267.6 H 280.2 V 224 H 292.8 H 305.4 V 214 H 318.0" fill="none" stroke="#7bc49e" stroke-opacity="0.75" stroke-width="1.35"/>
 </svg>
