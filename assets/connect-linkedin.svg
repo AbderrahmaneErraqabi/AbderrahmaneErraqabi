@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="68" viewBox="0 0 284 68" role="img" aria-label="LinkedIn — in/abderrahmane-er-raqabi">
+  <rect x="0.75" y="0.75" width="282.5" height="66.5" rx="11" fill="#121215" stroke="#242429" stroke-width="1"/>
+  <rect x="14" y="15" width="38" height="38" rx="8" fill="#18181c" stroke="#242429" stroke-width="1"/>
+  <g transform="translate(22, 23)">
+    <g fill="none" stroke="#7da8d8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="16" height="16" rx="3"/>
+      <path d="M7.5 9.5v5.5M7.5 7v.1M11 15v-3.2a2 2 0 0 1 4 0V15M11 10.5v4.5"/>
+    </g>
+  </g>
+  <text x="64" y="30.5" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" font-weight="600" fill="#f3f3f1">LinkedIn</text>
+  <text x="64" y="48.5" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="400" fill="#9898a0">in/abderrahmane-er-raqabi</text>
+  <text x="268" y="31" text-anchor="end" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#686870">↗</text>
+</svg>

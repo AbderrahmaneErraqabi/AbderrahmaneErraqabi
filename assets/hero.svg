@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-label="Abderrahmane Er-Raqabi — Electrical Engineering · Polytechnique Montréal">
+  <defs>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="878" height="214" rx="11"/>
+    </clipPath>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151519"/>
+      <stop offset="100%" stop-color="#101013"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="878.5" height="214.5" rx="12" fill="url(#heroBg)" stroke="#242429" stroke-width="1"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Subtle precision signal lines -->
+    <line x1="608.0" y1="74" x2="608.0" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="637.5" y1="74" x2="637.5" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="667.0" y1="74" x2="667.0" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="696.5" y1="74" x2="696.5" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="726.0" y1="74" x2="726.0" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="755.5" y1="74" x2="755.5" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="785.0" y1="74" x2="785.0" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="814.5" y1="74" x2="814.5" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <line x1="844.0" y1="74" x2="844.0" y2="184" stroke="#242429" stroke-opacity="0.45" stroke-width="0.9"/>
+    <path d="M 608 102 H 617.8 V 86 H 627.6 V 102 H 637.4 V 86 H 647.2 V 102 H 657.0 V 86 H 666.8 V 102 H 676.6 V 86 H 686.4 V 102 H 696.2 V 86 H 706.0 V 102 H 715.8 V 86 H 725.6 V 102 H 735.4 V 86 H 745.2 V 102 H 755.0 V 86 H 764.8 V 102 H 774.6 V 86 H 784.4 V 102 H 794.2 V 86 H 804.0 V 102 H 813.8 V 86 H 823.6 V 102 H 833.4 V 86 H 843.2" fill="none" stroke="#7bc49e" stroke-opacity="0.45" stroke-width="1.25" stroke-linejoin="miter"/>
+    <path d="M 608 140 H 617.8 H 627.6 V 122 H 637.4 H 647.2 V 140 H 657.0 V 122 H 666.8 V 140 H 676.6 H 686.4 V 122 H 696.2 H 706.0 H 715.8 V 140 H 725.6 V 122 H 735.4 V 140 H 745.2 H 755.0 V 122 H 764.8 V 140 H 774.6 V 122 H 784.4 H 794.2 V 140 H 804.0 H 813.8 V 122 H 823.6 H 833.4 V 140 H 843.2" fill="none" stroke="#7da8d8" stroke-opacity="0.52" stroke-width="1.25" stroke-linejoin="miter"/>
+    <path d="M 608 176 H 617.8 V 160 H 627.6 H 637.4 H 647.2 V 176 H 657.0 H 666.8 V 160 H 676.6 H 686.4 V 176 H 696.2 V 160 H 706.0 H 715.8 H 725.6 H 735.4 V 176 H 745.2 H 755.0 V 160 H 764.8 V 176 H 774.6 H 784.4 V 160 H 794.2 H 804.0 H 813.8 V 176 H 823.6 V 160 H 833.4 V 176 H 843.2" fill="none" stroke="#d4a86a" stroke-opacity="0.38" stroke-width="1.25" stroke-linejoin="miter"/>
+  </g>
+  <!-- Refined header bar -->
+  <circle cx="42" cy="40" r="2.8" fill="#7bc49e"/>
+  <text x="54" y="44" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#9898a0" letter-spacing="0.15">Electrical Engineering · Polytechnique Montréal</text>
+  <!-- Understated personal mark -->
+  <text x="842" y="44" text-anchor="end" font-family='"SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace' font-size="13" font-weight="500">
+    <tspan fill="#7da8d8">&lt;</tspan><tspan fill="#f3f3f1">abderrahmane</tspan><tspan fill="#686870">/&gt;</tspan>
+  </text>
+  <!-- Display Name -->
+  <text x="38" y="102" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="35" font-weight="600" fill="#f3f3f1" letter-spacing="-0.85">Abderrahmane Er-Raqabi</text>
+  <!-- Clean 2-line summary -->
+  <text x="38" y="138" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.8" font-weight="400" fill="#9898a0">
+    <tspan x="38" dy="0">Embedded systems, FPGA design, and real-time digital signal processing.</tspan>
+    <tspan x="38" dy="24">Building hardware-software systems, PCBs, and automated verification tools.</tspan>
+  </text>
+  <!-- Quiet location line -->
+  <text x="38" y="190" font-family='"Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="400" fill="#686870">Montreal, QC  ·  Hardware, Firmware &amp; Signal Processing</text>
+</svg>
